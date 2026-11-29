@@ -1,6 +1,6 @@
 metrica,titulo,unidade,legado,abordagem_a,abordagem_b
-complexidade_media,Complexidade media por funcao (radon),pontos,11,3.375,11
-cobertura_linhas,Cobertura de linhas (pytest-cov),%,0,100,78
-testes_zero_shot,Testes passando sem ajuste (zero-shot),%,,95.7,9.1
-vulnerabilidades_bandit,Issues do bandit,quantidade,1,0,1
+complexidade_media,Complexidade media por funcao (radon),pontos,11,3.375,
+cobertura_linhas,Cobertura de linhas (pytest-cov),%,0,100,
+testes_zero_shot,Testes passando sem ajuste (zero-shot),%,,95.7,
+vulnerabilidades_bandit,Issues do bandit,quantidade,1,0,
 tempo_total,Tempo total cronometrado,min,,,

@@ -1,0 +1,5 @@
+RELATORIO DE GERACAO - ABORDAGEM B
+===================================
+
+refatorado_gerado.py | sintaxe ok | estrutura ok | 12 s
+testes_gerados.py | sintaxe ok | importacao e estrutura ok | 22 s

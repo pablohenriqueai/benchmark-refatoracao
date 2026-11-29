@@ -19,8 +19,7 @@
 6. [Estrutura do projeto](#6-estrutura-do-projeto)
 7. [Decisões de projeto](#7-decisões-de-projeto)
 8. [Análise crítica](#8-análise-crítica)
-9. [Pendências antes da entrega](#9-pendências-antes-da-entrega)
-10. [Documentação complementar](#10-documentação-complementar)
+9. [Documentação complementar](#10-documentação-complementar)
 
 ---
 
@@ -249,14 +248,6 @@ Um teste que passa não prova que o código está certo. Ele prova que o código
 
 ---
 
-## 9. Pendências antes da entrega
-
-- [ ] Preencher os tempos totais de cada abordagem na tabela de resultados.
-- [ ] Reconfirmar a complexidade (11) e as issues do bandit (1) do legado com os comandos da seção 5.5.
-- [ ] Trocar as imagens antigas da pasta `imagensread/` pelas seis atuais.
-- [ ] Mover `Relatorio_Tecnico_N2_Benchmark.pdf` para a pasta `documentos/`.
-- [ ] Remover o arquivo `diagnostico.txt` da raiz do projeto.
-- [ ] Trocar `LEIAME.md` por este `README.md`.
 
 ### Limitações conhecidas
 
@@ -266,7 +257,7 @@ Um teste que passa não prova que o código está certo. Ele prova que o código
 
 ---
 
-## 10. Documentação complementar
+## 9. Documentação complementar
 
 | Documento | Conteúdo |
 |---|---|
